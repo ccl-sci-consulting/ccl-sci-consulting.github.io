@@ -1,10 +1,10 @@
 
 :root {
-  --navy: #101f35;
-  --navy2: #1a304c;
+  --navy: #3f3f3f;
+  --navy2: #000000;
   --gold: #c7a66a;
-  --ink: #172333;
-  --muted: #667386;
+  --ink: #3f3f3f;
+  --muted: #6b6b6b;
   --paper: #f7f8fa;
   --white: #fff;
 }
@@ -81,7 +81,7 @@ nav {
   margin-left: auto;
   font-size: 1rem;
   font-weight: 550;
-  color: #172333;
+  color: #3f3f3f;
   white-space: nowrap;
 }
 
@@ -123,7 +123,7 @@ nav {
   padding: 8px;
   background: white;
   border: 1px solid #e8ebef;
-  box-shadow: 0 12px 30px rgba(16,31,53,.12);
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
   border-radius: 4px;
   display: grid;
   gap: 2px;
@@ -145,8 +145,8 @@ nav {
 .hero {
   background: linear-gradient(
     115deg,
-    rgba(16,31,53,.98),
-    rgba(26,48,76,.94)
+    rgba(63,63,63,.98),
+    rgba(0,0,0,.94)
   );
   color: white;
   padding: 75px 0 80px;
@@ -198,7 +198,7 @@ nav {
 
 .hero-content p {
   max-width: 480px;
-  color: #d3dce7;
+  color: #d3d3d3;
   font-size: .95rem;
   line-height: 1.6;
   margin: 0;
@@ -224,7 +224,7 @@ nav {
 
 .primary {
   background: var(--gold);
-  color: #142238;
+  color: #000000;
 }
 
 .primary:hover {
@@ -233,7 +233,7 @@ nav {
 }
 
 .secondary {
-  border: 1px solid #8794a5;
+  border: 1px solid #8a8a8a;
   color: white;
 }
 
@@ -376,7 +376,7 @@ h2 {
 }
 
 .page-hero p {
-  color: #d3dce7;
+  color: #d3d3d3;
   max-width: 720px;
   margin: 0;
   font-size: 1.08rem;
@@ -406,7 +406,7 @@ h2 {
 
 .testimonial blockquote {
   margin: 16px 0 0;
-  color: #445164;
+  color: #555555;
   font-style: italic;
   font-size: 1.03rem;
 }
@@ -437,7 +437,7 @@ h2 {
 }
 
 .contact .intro {
-  color: #cbd5e1;
+  color: #d0d0d0;
 }
 
 .contact-row {
@@ -447,7 +447,7 @@ h2 {
   gap: 30px;
   margin-top: 34px;
   padding-top: 30px;
-  border-top: 1px solid #3a4b61;
+  border-top: 1px solid #555555;
 }
 
 /* =========================
@@ -455,8 +455,8 @@ h2 {
 ========================= */
 
 footer {
-  background: #0b1728;
-  color: #aeb9c8;
+  background: #000000;
+  color: #bdbdbd;
   padding: 24px 0;
   font-size: .82rem;
 }
