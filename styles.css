@@ -1,9 +1,8 @@
-
 :root {
-  --navy: #3f3f3f;
-  --navy2: #000000;
+  --navy: #01454F;
+  --navy2: #0B2B33;
   --gold: #c7a66a;
-  --ink: #3f3f3f;
+  --ink: #01454F;
   --muted: #6b6b6b;
   --paper: #f7f8fa;
   --white: #fff;
@@ -81,7 +80,7 @@ nav {
   margin-left: auto;
   font-size: 1rem;
   font-weight: 550;
-  color: #3f3f3f;
+  color: var(--navy);
   white-space: nowrap;
 }
 
@@ -145,8 +144,8 @@ nav {
 .hero {
   background: linear-gradient(
     115deg,
-    rgba(63,63,63,.98),
-    rgba(0,0,0,.94)
+    rgba(1,69,79,.98),
+    rgba(11,43,51,.94)
   );
   color: white;
   padding: 75px 0 80px;
@@ -224,7 +223,7 @@ nav {
 
 .primary {
   background: var(--gold);
-  color: #000000;
+  color: #0B2B33;
 }
 
 .primary:hover {
@@ -447,7 +446,7 @@ h2 {
   gap: 30px;
   margin-top: 34px;
   padding-top: 30px;
-  border-top: 1px solid #555555;
+  border-top: 1px solid rgba(255,255,255,.25);
 }
 
 /* =========================
@@ -455,7 +454,7 @@ h2 {
 ========================= */
 
 footer {
-  background: #000000;
+  background: var(--navy2);
   color: #bdbdbd;
   padding: 24px 0;
   font-size: .82rem;
