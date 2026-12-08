@@ -149,7 +149,7 @@ nav {
     rgba(11,43,51,.94)
   );
   color: white;
-  padding: 75px 0 80px;
+  padding: 30px 0 30px;
   position: relative;
   overflow: hidden;
 }
@@ -365,7 +365,7 @@ h2 {
     var(--navy2)
   );
   color: white;
-  padding: 45px 0 45px;
+  padding: 30px 0 30px;
 }
 
 .page-hero h1 {
