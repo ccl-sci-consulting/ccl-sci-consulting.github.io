@@ -613,3 +613,38 @@ footer {
   text-transform: none !important;
   font-variant: normal !important;
 }
+
+
+/* Mission hero: title and logo side by side */
+
+.mission-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.mission-hero h1 {
+  margin: 0;
+  color: #ffffff;
+}
+
+.mission-logo {
+  width: 130px;
+  height: auto;
+  max-height: 100px;
+  object-fit: contain;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .mission-hero {
+    gap: 15px;
+  }
+
+  .mission-logo {
+    width: 90px;
+    max-height: 75px;
+  }
+}
