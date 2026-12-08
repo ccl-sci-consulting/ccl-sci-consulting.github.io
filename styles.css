@@ -1,3 +1,4 @@
+
 :root {
   --navy: #01454F;
   --navy2: #0B2B33;
@@ -423,6 +424,49 @@ h2 {
 }
 
 /* =========================
+   MISSION HERO
+   Same logo and alignment as HOME
+========================= */
+
+.page-hero .hero-inner.hero-brand-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+}
+
+.page-hero .hero-logo-container {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-hero .hero-logo {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.page-hero .hero-content {
+  flex: 1;
+  max-width: 580px;
+  text-align: left;
+}
+
+.page-hero .hero-content h1 {
+  margin: 0;
+  color: white;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.1;
+  letter-spacing: -.04em;
+  text-transform: none;
+  font-variant: normal;
+}
+
+/* =========================
    CONTACT
 ========================= */
 
@@ -494,6 +538,14 @@ footer {
   .hero-logo {
     width: 215px;
   }
+
+  .page-hero .hero-inner.hero-brand-layout {
+    gap: 35px;
+  }
+
+  .page-hero .hero-logo {
+    width: 215px;
+  }
 }
 
 /* =========================
@@ -554,6 +606,27 @@ footer {
     flex-wrap: wrap;
   }
 
+  /* Mission mobile layout */
+
+  .page-hero .hero-inner.hero-brand-layout {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .page-hero .hero-logo {
+    width: 190px;
+  }
+
+  .page-hero .hero-content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .page-hero .hero-content h1 {
+    font-size: 1.65rem;
+  }
+
   .about-grid,
   .cards,
   .approach-grid,
@@ -607,44 +680,12 @@ footer {
   .hero-content h1 {
     font-size: 1.5rem;
   }
-}
 
-.hero-content h1 {
-  text-transform: none !important;
-  font-variant: normal !important;
-}
-
-
-/* Mission hero: title and logo side by side */
-
-.mission-hero {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
-}
-
-.mission-hero h1 {
-  margin: 0;
-  color: #ffffff;
-}
-
-.mission-logo {
-  width: 130px;
-  height: auto;
-  max-height: 100px;
-  object-fit: contain;
-}
-
-/* Mobile layout */
-
-@media (max-width: 600px) {
-  .mission-hero {
-    gap: 15px;
+  .page-hero .hero-logo {
+    width: 175px;
   }
 
-  .mission-logo {
-    width: 90px;
-    max-height: 75px;
+  .page-hero .hero-content h1 {
+    font-size: 1.5rem;
   }
 }
