@@ -628,3 +628,161 @@ footer {
 .about-text p {
   margin-bottom: 1.2rem;
 }
+
+
+/* =========================================
+   HOME PAGE - NEW HEADER AND HERO LAYOUT
+========================================= */
+
+/* Navigation aligned to the left - HOME ONLY */
+
+.home-page nav {
+  justify-content: flex-start;
+}
+
+.home-page .navlinks {
+  justify-content: flex-start;
+  margin-left: 0;
+  width: 100%;
+}
+
+/* Hero background - lighter colour */
+
+.home-page .hero {
+  background: #E7F0EF;
+  color: var(--navy);
+  padding: 55px 0;
+}
+
+/* Logo and text in two columns */
+
+.home-page .hero-brand-layout {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 65px;
+}
+
+/* Logo column */
+
+.home-page .hero-logo-container {
+  flex: 0 0 32%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-page .hero-logo {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Text column */
+
+.home-page .hero-content {
+  flex: 1;
+  width: auto;
+  max-width: 680px;
+}
+
+.home-page .hero-content h1 {
+  color: var(--navy);
+  max-width: 650px;
+}
+
+.home-page .hero-content p {
+  color: #536B6D;
+  max-width: 580px;
+}
+
+/* Buttons */
+
+.home-page .secondary {
+  border: 1px solid var(--navy);
+  color: var(--navy);
+}
+
+.home-page .secondary:hover {
+  border-color: var(--gold);
+  color: #9a7a43;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+  .home-page .hero-brand-layout {
+    gap: 35px;
+  }
+
+  .home-page .hero-logo-container {
+    flex-basis: 30%;
+  }
+
+  .home-page .hero-logo {
+    max-width: 250px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+  .home-page .hero {
+    padding: 45px 0;
+  }
+
+  .home-page .hero-brand-layout {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .home-page .hero-logo-container {
+    flex: none;
+    width: 100%;
+  }
+
+  .home-page .hero-logo {
+    width: 75%;
+    max-width: 260px;
+  }
+
+  .home-page .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .home-page .hero-content h1 {
+    font-size: 1.65rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-page .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-page .hero-content .actions {
+    justify-content: center;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 460px) {
+
+  .home-page .hero-logo {
+    width: 80%;
+    max-width: 220px;
+  }
+
+  .home-page .hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+}
