@@ -314,7 +314,8 @@ body.inner-page header nav.inner-nav .brand {
 /* Hover effects */
 .primary:hover {
   background: #d8bc8a;
-  border-color: #d8bc8a;
+  border: 1px solid white;
+  color: #17313D;
 }
 
 .secondary:hover {
