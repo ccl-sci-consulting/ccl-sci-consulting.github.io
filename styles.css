@@ -31,8 +31,10 @@ a {
 }
 
 .wrap {
-  width: min(1120px, calc(100% - 44px));
-  margin: auto;
+  width: calc(100% - 44px);
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* =========================
@@ -352,6 +354,12 @@ h2 {
   max-width: 690px;
   color: var(--muted);
   font-size: 1.08rem;
+}
+
+main p,
+.testimonial blockquote {
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 /* =========================
