@@ -302,25 +302,27 @@ body.inner-page header nav.inner-nav .brand {
   background: #c7a66a;
   color: #17313D;
   border: 1px solid #c7a66a;
+  transition: background .3s ease, color .3s ease, border-color .3s ease;
 }
 
-/* Secondary button - TRANSPARENT */
+/* Secondary button - WHITE */
 .secondary {
   background: white;
   color: #315F7D;
-  border-color: white;
+  border: 1px solid white;
+  transition: background .3s ease, color .3s ease, border-color .3s ease;
 }
 
 /* Hover effects */
 .primary:hover {
-  background: #d8bc8a;
+  background: #c7a66a;
   border: 1px solid white;
-  color: #17313D;
+  color: white;
 }
 
 .secondary:hover {
   background: #315F7D;
-  border: 1px solid #315F7D;
+  border: 1px solid white;
   color: white;
 }
 
