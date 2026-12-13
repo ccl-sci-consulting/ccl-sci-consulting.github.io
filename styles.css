@@ -323,16 +323,6 @@ body.inner-page header nav.inner-nav .brand {
   border-color: white;
 }
 
-.home-page .secondary {
-  border: 1px solid var(--primer-rectangulo);
-  color: var(--primer-rectangulo);
-}
-
-.home-page .secondary:hover {
-  border-color: var(--gold);
-  color: #9a7a43;
-}
-
 /* =========================
    GENERAL SECTIONS
 ========================= */
