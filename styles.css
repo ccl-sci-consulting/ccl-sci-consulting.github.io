@@ -297,29 +297,29 @@ body.inner-page header nav.inner-nav .brand {
   transition: all .25s ease;
 }
 
-/* Primary button */
+/* Primary button - GOLD */
 .primary {
-  background: var(--gold);
+  background: #c7a66a;
   color: #17313D;
-  border: 1px solid var(--gold);
+  border: 1px solid #c7a66a;
 }
 
-.primary:hover {
-  background: white;
-  border-color: white;
-  color: var(--primer-rectangulo);
-}
-
-/* Secondary button */
+/* Secondary button - TRANSPARENT */
 .secondary {
   background: transparent;
   border: 1px solid white;
   color: white;
 }
 
+/* Hover effects */
+.primary:hover {
+  background: #d8bc8a;
+  border-color: #d8bc8a;
+}
+
 .secondary:hover {
   background: white;
-  color: var(--primer-rectangulo);
+  color: #315F7D;
   border-color: white;
 }
 
