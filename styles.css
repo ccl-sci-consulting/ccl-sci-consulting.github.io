@@ -1,3 +1,4 @@
+
 :root {
   --primer-rectangulo: #01454F;
   --segundo-rectangulo: #368B78;
@@ -136,6 +137,25 @@ nav {
 
 .language-menu a:hover {
   background: var(--paper);
+}
+
+/* =========================
+   INNER PAGES NAVIGATION
+   TABS LEFT - LOGO RIGHT
+========================= */
+
+.inner-page nav {
+  justify-content: space-between;
+}
+
+.inner-page .navlinks {
+  justify-content: flex-start;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.inner-page .brand {
+  margin-left: auto;
 }
 
 /* =========================
@@ -455,7 +475,7 @@ h2 {
 ========================= */
 
 footer {
-  background: var(--segundo-rectangulo);
+  background: var(--primer-rectangulo);
   color: #bdbdbd;
   padding: 24px 0;
   font-size: .82rem;
@@ -517,6 +537,21 @@ footer {
     flex-wrap: wrap;
     gap: 10px 20px;
     font-size: .9rem;
+  }
+
+  /* Inner pages: navigation left, logo right */
+
+  .inner-page nav {
+    justify-content: space-between;
+  }
+
+  .inner-page .navlinks {
+    margin-left: 0;
+    margin-right: auto;
+  }
+
+  .inner-page .brand {
+    margin-left: auto;
   }
 
   .hero {
