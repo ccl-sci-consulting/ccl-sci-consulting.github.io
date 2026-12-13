@@ -322,8 +322,6 @@ body.inner-page header nav.inner-nav .brand {
   background: #315F7D;
   border: 1px solid #315F7D;
   color: white;
-  transform: translateY(-3px);
-  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.22);
 }
 
 /* =========================
