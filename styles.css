@@ -773,3 +773,30 @@ footer {
     font-size: 1.5rem;
   }
 }
+
+
+/* FIX: navigation order on all inner pages */
+body.inner-page header nav.inner-nav {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  flex-direction: initial !important;
+  justify-content: initial !important;
+  align-items: center !important;
+}
+
+body.inner-page header nav.inner-nav .navlinks {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  justify-self: start !important;
+  order: 0 !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+body.inner-page header nav.inner-nav .brand {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  justify-self: end !important;
+  order: 0 !important;
+  margin-left: 0 !important;
+}
