@@ -289,31 +289,38 @@ body.inner-page header nav.inner-nav .brand {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 13px 22px;
+  padding: 12px 25px;
   border-radius: 3px;
-  font-size: .9rem;
-  font-weight: 650;
-  transition: .2s;
+  font-size: .86rem;
+  font-weight: 600;
+  letter-spacing: .025em;
+  transition: all .25s ease;
 }
 
+/* Primary button */
 .primary {
   background: var(--gold);
-  color: #0B2B33;
+  color: #17313D;
+  border: 1px solid var(--gold);
 }
 
 .primary:hover {
-  background: #d8bc8a;
-  transform: translateY(-2px);
+  background: white;
+  border-color: white;
+  color: var(--primer-rectangulo);
 }
 
+/* Secondary button */
 .secondary {
-  border: 1px solid #8a8a8a;
+  background: transparent;
+  border: 1px solid white;
   color: white;
 }
 
 .secondary:hover {
-  border-color: var(--gold);
-  color: var(--gold);
+  background: white;
+  color: var(--primer-rectangulo);
+  border-color: white;
 }
 
 .home-page .secondary {
