@@ -1,11 +1,10 @@
-
 :root {
-  --navy: #01454F;
-  --navy2: #0B2B33;
+  --primer-rectangulo: #01454F;
+  --segundo-rectangulo: #368B78;
   --gold: #c7a66a;
   --ink: #01454F;
   --muted: #6b6b6b;
-  --paper: #368B78;
+  --paper: #f7f8fa;
   --white: #fff;
 }
 
@@ -44,7 +43,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--navy);
+  background: var(--primer-rectangulo);
   color: white;
   border-bottom: none;
 }
@@ -127,7 +126,7 @@ nav {
   border-radius: 4px;
   display: grid;
   gap: 2px;
-  color: var(--navy);
+  color: var(--primer-rectangulo);
 }
 
 .language-menu a {
@@ -260,7 +259,7 @@ h2 {
   font-size: clamp(2rem, 4vw, 3rem);
   line-height: 1.15;
   letter-spacing: -.035em;
-  color: var(--navy);
+  color: var(--primer-rectangulo);
   margin: 14px 0 20px;
 }
 
@@ -285,7 +284,7 @@ h2 {
   background: var(--paper);
   padding: 38px;
   border-left: 3px solid var(--gold);
-  color: var(--navy);
+  color: var(--primer-rectangulo);
   font-size: 1.25rem;
   line-height: 1.55;
 }
@@ -320,7 +319,7 @@ h2 {
 }
 
 .card h3 {
-  color: var(--navy);
+  color: var(--primer-rectangulo);
   font-size: 1.18rem;
   margin: 18px 0 10px;
 }
@@ -343,7 +342,7 @@ h2 {
 }
 
 .approach-grid h3 {
-  color: var(--navy);
+  color: var(--primer-rectangulo);
   font-size: 1.08rem;
 }
 
@@ -440,7 +439,7 @@ h2 {
 
 .contact-email {
   display: inline-block;
-  color: var(--navy);
+  color: var(--primer-rectangulo);
   font-size: 1.12rem;
   font-weight: 650;
   overflow-wrap: anywhere;
@@ -456,7 +455,7 @@ h2 {
 ========================= */
 
 footer {
-  background: var(--navy2);
+  background: var(--segundo-rectangulo);
   color: #bdbdbd;
   padding: 24px 0;
   font-size: .82rem;
@@ -546,7 +545,6 @@ footer {
     flex-wrap: wrap;
   }
 
-
   .about-grid,
   .cards,
   .approach-grid,
@@ -606,6 +604,7 @@ footer {
 }
 
 /* About page text formatting */
+
 .about-text {
   text-align: justify;
   text-justify: inter-word;
@@ -616,19 +615,6 @@ footer {
 .about-text p {
   margin-bottom: 1.2rem;
 }
-
-/* About page text formatting */
-.about-text {
-  text-align: justify;
-  text-justify: inter-word;
-  line-height: 1.7;
-  max-width: 100%;
-}
-
-.about-text p {
-  margin-bottom: 1.2rem;
-}
-
 
 /* =========================================
    HOME PAGE - NEW HEADER AND HERO LAYOUT
@@ -646,11 +632,11 @@ footer {
   width: 100%;
 }
 
-/* Hero background - lighter colour */
+/* Hero background - second rectangle */
 
 .home-page .hero {
-  background: #E7F0EF;
-  color: var(--navy);
+  background: var(--segundo-rectangulo);
+  color: white;
   padding: 55px 0;
 }
 
@@ -689,20 +675,20 @@ footer {
 }
 
 .home-page .hero-content h1 {
-  color: var(--navy);
+  color: var(--primer-rectangulo);
   max-width: 650px;
 }
 
 .home-page .hero-content p {
-  color: #536B6D;
+  color: #ffffff;
   max-width: 580px;
 }
 
 /* Buttons */
 
 .home-page .secondary {
-  border: 1px solid var(--navy);
-  color: var(--navy);
+  border: 1px solid var(--primer-rectangulo);
+  color: var(--primer-rectangulo);
 }
 
 .home-page .secondary:hover {
